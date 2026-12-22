@@ -13,6 +13,7 @@ You're the on-call SOC analyst. Alerts come in, you decide what to do, and every
 - Brings some mistakes back: an attacker you don't fully remove can return in a later incident
 - Maps incidents to MITRE ATT&CK techniques and scores you by area
 - Offers a short practice drill when you score low in certain areas
+- Keeps a history of your scores, shows your weakest areas, and gets harder as you improve
 
 ## Incident types
 
@@ -49,7 +50,7 @@ The second command only affects the PowerShell window you have open. On a work c
 | Realistic | 45 seconds | Some red herrings |
 | 3 AM | 25 seconds | Heavy noise |
 
-New to it? Start with Training, and say yes to the briefing.
+New to it? Start with Training, and say yes to the briefing. In the timed modes, letting the clock run out scores zero and counts as a critical miss.
 
 ## How you're graded
 
