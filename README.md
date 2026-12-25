@@ -1,3 +1,5 @@
+<img width="656" height="422" alt="Screenshot 2026-12-25 122403" src="https://github.com/user-attachments/assets/8f9d42da-0305-445a-b54f-817d8f3cd85d" />
+
 # Kobayashi Maru: SOC Analyst Edition
 
 A no-win incident response simulator for security analysts, written in PowerShell.
